@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12284c">
+<title>Mi carrera · Diseño y Producción Multimedial</title>
+<meta name="description" content="Qué finales puedo rendir, qué materias me falta cursar y cuáles ya aprobé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:wght@600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <p class="uni">Licenciatura en Diseño y Producción Multimedial, UNLaR</p>
+    <h1>¿A qué me puedo presentar?</h1>
+    <div class="tira" id="tira" role="img"></div>
+    <div class="cuentas" id="cuentas"></div>
+  </div>
+</header>
+<main class="in">
+  <section class="ahora" aria-labelledby="t1">
+    <div>
+      <h2 id="t1">Finales que podés rendir</h2>
+      <p class="sub">Tocá “La aprobé” para ver qué se habilita después.</p>
+      <div class="acciones" id="rendir"></div>
+    </div>
+    <div>
+      <h2>Materias que podés cursar</h2>
+      <p class="sub">Ya tenés regularizadas todas sus correlativas.</p>
+      <div class="acciones" id="cursar"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t2">
+    <h2 id="t2">Mapa de la carrera</h2>
+    <p class="sub">Elegí una materia para ver qué necesita y qué habilita. Color pleno: podés avanzar ahora.</p>
+    <div class="barra">
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar materias"></div>
+      <input id="buscar" type="search" placeholder="Buscar materia" aria-label="Buscar materia">
+    </div>
+    <div class="zona">
+      <div class="mapa" id="mapa"></div>
+      <aside class="ficha" id="ficha" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <section aria-labelledby="t3">
+    <h2 id="t3">Camino para rendir los finales</h2>
+    <p class="sub" id="caminoSub"></p>
+    <ol class="camino" id="camino"></ol>
+  </section>
+  <footer>Datos de SIU Guaraní al <span id="fecha"></span>. No incluye el vencimiento de las regularidades ni las fechas de las mesas: confirmalos en Guaraní.</footer>
+</main>
+<div class="simul" id="simul" hidden><span id="simulTxt"></span><button type="button" id="deshacer">Deshacer</button><button type="button" id="reset">Volver a Guaraní</button></div>
+<div class="aviso" id="aviso" role="status"></div>
+<script src="plan.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
